@@ -1,0 +1,24 @@
+1 24 "MemoryCleanup.manifest"
+101 ICON "MemoryCleanup.ico"
+1 VERSIONINFO
+ FILEVERSION 3,0,0,0
+ PRODUCTVERSION 3,0,0,0
+ FILEOS 0x40004
+ FILETYPE 0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Memory Cleanup"
+            VALUE "FileVersion", "3.0.0.0"
+            VALUE "OriginalFilename", "MemoryCleanup.exe"
+            VALUE "ProductName", "Memory Cleanup"
+            VALUE "ProductVersion", "3.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
